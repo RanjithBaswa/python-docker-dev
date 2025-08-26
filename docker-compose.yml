@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    container_name: pydev
+    volumes:
+      - ./src:/app/src
+    ports:
+      - "8000:8000"
